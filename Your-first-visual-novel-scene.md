@@ -14,6 +14,8 @@ This guide walks you through creating your first dialogue scene, then adding bac
 4. Save and close the txt file, then click the engine **Play** button.
    Your dialogue will now appear in the game.
 
+`Start.txt` must remain as the start of the story and should not be moved.
+
 ## Part 2: Generate Backgrounds and Characters
 
 ### 1) Place assets in the correct folders
